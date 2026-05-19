@@ -1,0 +1,8 @@
+{
+  "name": "easyassignments Checkout",
+  "description": "A secure and professional checkout experience for academic support services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
